@@ -1,0 +1,9 @@
+# Archivos y carpetas a ignorar por git
+__pycache__/
+*.pyc
+.env
+*.ipynb_checkpoints/
+data/raw/
+data/processed/
+models/
+.DS_Store
